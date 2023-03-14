@@ -4,7 +4,7 @@
 
 ### ticket_ref_url
 With this field you can add an issue tracker to your porjects settings.  
-This can be used to reference your bookings directly to an issue.
+This can be used to reference your bookings directly to an issue (see [Bookings#ticket_no](https://github.com/Zhylon/docs-projects/wiki/Bookings#ticket_no)).
 
 GitHub Issues example:  
 **https[]()://github.com/user/project/issues/**
